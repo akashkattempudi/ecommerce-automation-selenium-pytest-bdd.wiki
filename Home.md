@@ -1,6 +1,6 @@
-Automationexercise-Selenium-Pytest Wiki
+Automation exercise-Selenium-Pytest + BDD Wiki
 
-Welcome to the Automationexercise-Selenium-Pytest wiki!
+Welcome to the Automation exercise-Selenium-Pytest + BDD wiki!
 This repository contains an end-to-end Selenium automation framework using Python, Pytest, Behave (BDD), and the Page Object Model (POM) design pattern. It automates functional testing for the Automation Exercise demo application.
 
 🚀 Features
