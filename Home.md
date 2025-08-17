@@ -1,7 +1,7 @@
 Automationexercise-Selenium-Pytest Wiki
 
 Welcome to the Automationexercise-Selenium-Pytest wiki!
-This repository contains an end-to-end Selenium automation framework using Python, Pytest, and the Page Object Model (POM) design pattern. It automates functional testing for the Automation Exercise demo application.
+This repository contains an end-to-end Selenium automation framework using Python, Pytest, Behave (BDD), and the Page Object Model (POM) design pattern. It automates functional testing for the Automation Exercise demo application.
 
 🚀 Features
 
@@ -9,20 +9,26 @@ Selenium WebDriver for browser automation
 
 Pytest for test execution
 
+Behave for BDD-style scenarios
+
 Page Object Model (POM) for maintainable code
 
 HTML and Allure reports for test results
 
 Pytest fixtures (conftest.py) for setup & teardown
 
+Automated test execution using run_bdd_pytest.bat
+
 📂 Project Structure
 Automationexercise-Selenium-Pytest/
 │── selenium_tests/
 │   ├── pages/        # Page object classes (locators + actions)
 │   ├── test_pages/   # Test cases using Pytest
+│── features/          # BDD feature files and step definitions (Behave)
 │── utilities/         # Helper methods and reusable code
 │── reports/           # Generated test reports (HTML & Allure)
 │── conftest.py        # Pytest fixtures and browser setup
+│── run_bdd_pytest.bat # Batch file to run tests automatically
 │── requirements.txt   # Dependencies
 
 ⚙️ Installation & Setup
@@ -50,15 +56,25 @@ pip install -r requirements.txt
 
 ▶️ Running Tests
 
-Run all tests with HTML report
+Run all tests (HTML report)
 
 pytest -v --html=reports/report_chrome.html --self-contained-html
 
 
-Run all tests with Allure report
+Run all tests (Allure report)
 
 pytest -v --alluredir=reports/allure-results
 allure serve reports/allure-results
+
+
+Run BDD (Behave) tests
+
+behave
+
+
+Run tests automatically using batch file
+
+run_bdd_pytest.bat
 
 
 Run a specific test file
@@ -71,12 +87,11 @@ HTML Report: Opens in browser, shows detailed results.
 
 Allure Report: Interactive and visually rich, with test steps and failure screenshots.
 
-Reports are stored in:
-reports/ directory
+Reports are stored in: reports/ directory
 
 ✅ Current Status
 
-Selenium + Pytest framework is fully set up
+Selenium + Pytest + Behave framework is fully set up
 
 HTML & Allure reports configured
 
